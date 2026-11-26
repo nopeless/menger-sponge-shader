@@ -1,6 +1,7 @@
 # Menger Sponge Shader Lab
 
-> [!NOTE] AI was permitted to write the frontend, so Codex has been used to automatically generate the frontend. the shader code is written by myself
+>[!NOTE]
+>AI was permitted to write the frontend, so Codex has been used to automatically generate the frontend. the shader code is written by myself
 
 A raw WebGL2 + GLSL lab that climbs from a single triangle to a DDA-stepped 3D Menger sponge.
 It uses Three.js only where it helps (camera controls), keeping the render path in shaders.
